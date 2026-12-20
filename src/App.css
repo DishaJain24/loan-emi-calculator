@@ -1,0 +1,149 @@
+.app {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 30px 16px;
+}
+
+.calculator {
+  width: 100%;
+  max-width: 480px;
+  background: white;
+  padding: 32px;
+  border-radius: 16px;
+  box-shadow: 0 8px 35px rgba(0, 0, 0, 0.08);
+}
+
+h1 {
+  color: #173b70;
+  font-size: 27px;
+  margin-bottom: 8px;
+}
+
+.subtitle {
+  color: #718096;
+  margin-bottom: 28px;
+  font-size: 14px;
+}
+
+.form-group {
+  margin-bottom: 20px;
+}
+
+label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 8px;
+  color: #344054;
+}
+
+input {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #d0d5dd;
+  border-radius: 8px;
+  font-size: 15px;
+  outline: none;
+}
+
+input:focus {
+  border-color: #287cbb;
+  box-shadow: 0 0 0 3px rgba(40, 124, 187, 0.1);
+}
+
+.error {
+  color: #dc2626;
+  display: block;
+  font-size: 13px;
+  margin-top: 6px;
+}
+
+.actions {
+  display: flex;
+  gap: 12px;
+  margin-top: 25px;
+}
+
+button {
+  flex: 1;
+  padding: 13px;
+  background: #237aaf;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #185e8b;
+}
+
+button.reset {
+  background: #edf1f5;
+  color: #344054;
+}
+
+.result {
+  margin-top: 30px;
+  padding-top: 22px;
+  border-top: 1px solid #e5e7eb;
+}
+
+.result h2 {
+  color: #173b70;
+  font-size: 20px;
+  margin-bottom: 18px;
+}
+
+.emi-highlight {
+  background: #eaf5fb;
+  padding: 18px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+}
+
+.emi-highlight span {
+  color: #526b80;
+  font-size: 14px;
+}
+
+.emi-highlight h2 {
+  font-size: 27px;
+  margin: 8px 0 0;
+}
+
+.result-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  margin: 15px 0;
+  font-size: 14px;
+}
+
+.result-row span {
+  color: #667085;
+}
+
+.result-row strong {
+  text-align: right;
+  color: #344054;
+}
+
+.result-row.total {
+  border-top: 1px solid #e5e7eb;
+  padding-top: 15px;
+  font-weight: 700;
+}
+
+@media (max-width: 480px) {
+  .calculator {
+    padding: 22px;
+  }
+
+  h1 {
+    font-size: 23px;
+  }
+}
