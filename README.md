@@ -1,16 +1,65 @@
-# React + Vite
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+# Loan EMI Calculator
 
-Currently, two official plugins are available:
+A responsive Loan EMI Calculator built using React and Vite to calculate monthly EMIs, total interest payable, and total loan repayment.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Features
 
-## React Compiler
+- Calculate monthly loan EMI.
+- Calculate total interest payable.
+- Calculate total payment (principal + interest).
+- Input validation for loan amount, interest rate, and tenure.
+- Handles zero-interest loans.
+- INR currency formatting.
+- Responsive user interface.
+- Reset functionality.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Technologies Used
 
-## Expanding the ESLint configuration
+- React
+- JavaScript
+- Vite
+- CSS
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## EMI Formula
+
+EMI = [P × R × (1 + R)^N] / [(1 + R)^N - 1]
+
+Where:
+- P = Principal loan amount
+- R = Monthly interest rate (annual rate / 12 / 100)
+- N = Loan tenure in months
+
+For zero-interest loans:
+
+EMI = P / N
+
+## Installation and Setup
+
+1. Clone the repository:
+
+   git clone https://github.com/DishaJain24/loan-emi-calculator.git
+
+2. Navigate to the project directory:
+
+   cd loan-emi-calculator
+
+3. Install dependencies:
+
+   npm install
+
+4. Start the development server:
+
+   npm run dev
+
+5. Open the local URL displayed in the terminal.
+
+## Production Build
+
+To create a production build:
+
+npm run build
+
+## Author
+
+Disha Jain
